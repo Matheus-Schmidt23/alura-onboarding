@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Equipe de Marketing 2027 | Alura · Onboarding Executivo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@300;400;500;600&family=Roboto+Flex:opsz,wght@8..144,300;8..144,400;8..144,500;8..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pagina.css?v=56">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Alura"><img src="assets/alura-logo-branco.svg" alt="Alura"></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#topologia">Topologia</a>
+      <a href="#pm3">Equipe PM3</a>
+      <a href="#regras">Como funciona</a>
+      <a href="#fontes">Fontes</a>
+    </nav>
+    <a class="back" href="index.html">&larr; Menu do onboarding</a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="inicio" aria-label="Equipe de Marketing 2027">
+  <div class="hero">
+    <div class="hero-bg" style="background-image:url(assets/hero-equipe.jpg);background-position:50% 40%" aria-hidden="true"></div>
+    <div class="wrap"><div class="hero-copy">
+      <p class="kicker">05 · Equipe de Marketing 2027</p>
+      <h1 class="h-long">75 pessoas em quatro frentes, <em class="s">sob a liderança da Manuela Altoé</em></h1>
+      <p class="lead">O organograma de Receita para 2027: Branding, Aquisição, Student Experience e Podcasts. Pessoas da PM3 e da Casa do Código trabalham dentro dos times da Alura, e um terço da operação é de terceiros.</p>
+      <div class="btns">
+        <a class="btn primary" href="#topologia">Ver a topologia</a>
+        <a class="btn ghost" href="#regras">Como as áreas se conectam</a>
+      </div>
+    </div></div>
+  </div>
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>75</b><span>pessoas: 50 do time e 25 terceiros</span></div>
+      <div class="stat"><b>4</b><span>diretorias abaixo da Manuela Altoé, com 11 times</span></div>
+      <div class="stat"><b>10</b><span>posições marcadas como PM3, espalhadas por 6 times</span></div>
+      <div class="stat"><b>3</b><span>posições ainda sem nome (TBD), uma delas de liderança</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOPOLOGIA -->
+<section id="topologia" class="band paper" aria-labelledby="t-topo">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><i>01</i> Topologia</p>
+      <h2 id="t-topo">Da CMO aos times, <em class="s">em quatro frentes</em></h2>
+      <p class="sec-lead">Como a Equipe de Marketing da Alura se organiza em 2027: a Manuela Altoé no topo, quatro diretorias e onze times. Clique em um time para ver quem está nele.</p>
+    </div>
+    <div class="tp" id="tp" role="group" aria-label="Topologia da Equipe de Marketing da Alura"></div>
+    <div class="org-key tp-key">
+      <span><i></i>Time Alura</span><span><i class="pm3"></i>PM3</span><span><i class="cdc"></i>Casa do Código</span><span><i class="mud"></i>Mudança planejada</span><span><i class="ter"></i>Terceiros</span><span><i class="tbd"></i>Vaga sem nome (TBD)</span>
+    </div>
+    <p class="fonte">Fonte: slide "Organograma Receita | 2027". O número em cada card é o total de posições, contando o líder.</p>
+    <!-- dados da topologia (do slide "Organograma Receita | 2027"): não aparecem na página, alimentam os cards acima -->
+    <div id="organograma" hidden>
+    <div class="dir">
+      <div class="lead"><span class="k">Branding</span><h3>Matheus Schmidt</h3><p>Marca, comunicação e marketing de produto</p><div class="ct">19<small>posições</small></div></div>
+      <div class="teams" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+        <div class="team"><div class="hd pm3"><b>Thais Brazil</b><span>Comunicação · PM3</span></div><div class="mbs"><span class="mb pm3">João Vitor</span><span class="mb pm3">Nathaly</span><span class="mb ter">Magno</span></div><span class="ct">4 posições</span></div>
+        <div class="team"><div class="hd"><b>Valéria Lira</b><span>Comunicação</span></div><div class="mbs"><span class="mb">Beatriz C.</span><span class="mb">Nicole</span><span class="mb">Beatriz M.</span><span class="mb tbd">TBD</span><span class="mb">Macarena</span><span class="mb">Giulia</span><span class="mb ter">João</span><span class="mb ter">Renato</span><span class="mb cdc">Beatriz</span></div><span class="ct">10 posições</span></div>
+        <div class="team"><div class="hd"><b>Raul Mendes</b><span>Mkt de Produto</span></div><div class="mbs"><span class="mb mud q" title="No slide, o nome aparece em laranja, sem a caixa colorida">Julia</span><span class="mb">Mariana</span><span class="mb">Fabiana</span></div><span class="ct">4 posições</span></div>
+      </div>
+    </div>
+
+    <div class="dir">
+      <div class="lead"><span class="k">Aquisição</span><h3>Vanessa Fornaçon</h3><p>Dados, CRM, growth e vendas</p><div class="ct">32<small>posições</small></div></div>
+      <div class="teams">
+        <div class="team"><div class="hd"><b>Bárbara Campos</b><span>Dados</span></div><div class="mbs"><span class="mb mud">Lucas</span><span class="mb mud">Nathalia</span><span class="mb ter">Lucas</span></div><span class="ct">4 posições</span></div>
+        <div class="team"><div class="hd"><b>Renan Inoue</b><span>CRM</span></div><div class="mbs"><span class="mb pm3">Luanna</span><span class="mb">Inaê</span><span class="mb">Tainá</span><span class="mb">Tatiana</span><span class="mb ter">Thami</span><span class="mb ter">Gustavo</span></div><span class="ct">7 posições</span></div>
+        <div class="team"><div class="hd"><b>Bruno Compri</b><span>Growth / Performance</span></div><div class="mbs"><span class="mb pm3">José Edyr</span><span class="mb">Mayara</span><span class="mb">Vanessa</span><span class="mb">Ana Aleixo</span><span class="mb ter">Renan</span><span class="mb ter">Matheus</span><span class="mb ter">Lucas</span><span class="mb cdc">Guilherme</span></div><span class="ct">9 posições</span></div>
+        <div class="team"><div class="hd"><b>João Filizzola</b><span>IS · Inside Sales</span></div><div class="mbs"><span class="mb pm3">Isabella</span><span class="mb pm3">Monique</span><span class="mb pm3">Eduarda</span><span class="mb">Gabrielle</span><span class="mb">Caique</span><span class="mb">Mariana</span><span class="mb">Ana</span><span class="mb">Murilo</span><span class="mb">Heitor</span><span class="mb">Théo</span></div><span class="ct">11 posições</span></div>
+      </div>
+    </div>
+
+    <div class="dir">
+      <div class="lead"><span class="k">Student Experience</span><h3>Juliana Vian</h3><p>Operação, retenção, engajamento e suporte ao aluno</p><div class="ct">25<small>posições</small></div></div>
+      <div class="teams">
+        <div class="team"><div class="hd"><b>Daniel Adriano</b><span>SX Ops</span></div><div class="mbs"><span class="mb">Gabriel Toshi</span><span class="mb pm3">Gabriel Vitório</span><span class="mb">Cassios</span></div><span class="ct">4 posições</span></div>
+        <div class="team"><div class="hd"><b>Kelly Nascimento</b><span>Retenção</span></div><div class="mbs"><span class="mb">Carine</span><span class="mb">Amanda</span><span class="mb">Anna</span><span class="mb">Ewelin</span><span class="mb ter">Scooto</span><span class="mb ter">Scooto</span><span class="mb ter">Scooto</span></div><span class="ct">8 posições</span></div>
+        <div class="team"><div class="hd"><b>Rebeca Menezes</b><span>Engajamento e Suporte</span></div><div class="mbs"><span class="mb pm3 tbd">TBD · PM3</span><span class="mb">Maricy</span><span class="mb">Rafaela</span><span class="mb">Fernanda</span><span class="mb">Cintia</span><span class="mb">Amanda</span><span class="mb">Vitória</span><span class="mb">Laryssa</span><span class="mb ter">Scooto</span><span class="mb ter">Scooto</span></div><span class="ct">11 posições</span></div>
+        <div class="team" style="border-style:dashed;border-color:#C9A100"><div class="hd tbd"><b>TBD</b><span>Dados</span></div><p style="margin:0;font-size:13px;color:var(--muted);line-height:1.5">Liderança de dados de SX ainda sem nome no organograma.</p><span class="ct">1 posição</span></div>
+      </div>
+    </div>
+
+    <div class="dir">
+      <div class="lead"><span class="k">Podcasts</span><h3>Fabrício Carraro</h3><p>Podcasts da Alura</p><div class="ct">2<small>posições</small></div></div>
+      <div class="teams" style="grid-template-columns:minmax(0,1fr)">
+        <div class="team" style="max-width:320px"><div class="hd"><b>Marcus Mendes</b><span>Podcasts · terceiro</span></div><div class="mbs"><span class="mb ter">Terceiro</span></div></div>
+      </div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- PM3 -->
+<section id="pm3" class="band sky" aria-labelledby="t-pm3">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><i>02</i> Equipe PM3</p>
+      <h2 id="t-pm3">A topologia da PM3, <em class="s">dentro do mesmo time</em></h2>
+      <p class="sec-lead">Como a Equipe de Marketing da PM3 se organiza por área a partir de 2027. Clique em um card para ver o que cada pessoa faz.</p>
+    </div>
+    <div class="pt" role="group" aria-label="Topologia da Equipe de Marketing da PM3">
+      <div class="pt-root">Equipe de Marketing da PM3</div>
+      <div class="pt-tree">
+        <div class="pt-br pt-bd">
+          <details class="pt-n pt-hd"><summary><img class="pt-ph" src="assets/equipe-pm3/matheus.jpg" alt=""><span class="pt-tx"><b>Matheus Schmidt</b><small>Branding</small></span></summary><div class="pt-more"><p>Direciona a estratégia de marketing da PM3, integrando posicionamento de marca, estratégia comercial e ações de marketing.</p><ul><li>Direcionamento estratégico</li><li>Gestão de branding e posicionamento</li><li>Direção criativa e conceitual</li><li>Alinhamento de objetivos e metas</li><li>Análise de indicadores de performance</li><li>Integração entre Marketing, IS, Cursos</li></ul><a class="pt-in" href="https://www.linkedin.com/in/matheus-schmidt-de-camargo-572279134/" target="_blank" rel="noopener">LinkedIn</a></div></details>
+          <div class="pt-cols"><div class="pt-col"><h4 class="pt-lbl">Comunicação</h4>
+<details class="pt-n lead"><summary><img class="pt-ph" src="assets/equipe-pm3/thais.jpg" alt=""><span class="pt-tx"><b>Thais Brazil</b><span class="pt-tag">Liderança</span></span></summary><div class="pt-more"><p>Planeja, coordena e acompanha as campanhas de lançamento, da estratégia ao cronograma, alinhando times, metas e resultados.</p><ul><li>Planejamento estratégico de campanhas</li><li>Alinhamento de GTM e metas</li><li>Orquestração dos times envolvidos</li><li>Gestão do cronograma de campanhas</li><li>Coordenação de disparos</li><li>Documentação e Post-Mortem</li></ul><a class="pt-in" href="https://www.linkedin.com/in/thais-brazil/" target="_blank" rel="noopener">LinkedIn</a></div></details>
+<details class="pt-n"><summary><img class="pt-ph" src="assets/equipe-pm3/joao-caetano.jpg" alt=""><span class="pt-tx"><b>João Caetano</b></span></summary><div class="pt-more"><p>Executa a parte técnica e operacional das campanhas e participa ativamente do planejamento e da estratégia de cada lançamento.</p><ul><li>Desenvolvimento de landing pages</li><li>Gestão de integrações via Cloudflare</li><li>Execução de disparos</li><li>Segmentação de bases de contatos</li><li>Análise de desempenho das campanhas</li><li>Operacionalização de lançamentos</li></ul><a class="pt-in" href="https://www.linkedin.com/in/joao-vitor-caetano/" target="_blank" rel="noopener">LinkedIn</a></div></details>
+<details class="pt-n"><summary><img class="pt-ph" src="assets/equipe-pm3/nathaly.jpg" alt=""><span class="pt-tx"><b>Nathaly Nasario</b></span></summary><div class="pt-more"><p>Dá suporte à execução das campanhas, contribui com os lançamentos e realiza os disparos de WhatsApp e e-mail, apoiando a coordenação.</p><ul><li>Suporte à coordenação de campanhas</li><li>Apoio à execução de lançamentos</li><li>Disparos de WhatsApp</li><li>Suporte às demandas técnicas</li></ul><a class="pt-in" href="https://www.linkedin.com/in/nathaly-nasario/" target="_blank" rel="noopener">LinkedIn</a></div></details>
+<details class="pt-n"><summary><img class="pt-ph" src="assets/equipe-pm3/magno.jpg" alt=""><span class="pt-tx"><b>Magno Soares</b><small>Freelancer</small></span></summary><div class="pt-more"><p>Gerencia as redes sociais da PM3 e produz os conteúdos do calendário editorial, de carrosséis a Reels, com publicação diária de conteúdos.</p><ul><li>Gestão das redes sociais</li><li>Alinhamento do calendário editorial</li><li>Desenvolvimento de carrosséis</li><li>Produção e edição de Reels</li><li>Publicação diária de conteúdos</li></ul><a class="pt-in" href="https://www.linkedin.com/in/magno-soares-139b7b3a5/" target="_blank" rel="noopener">LinkedIn</a></div></details>
+          </div></div>
+        </div>
+        <div class="pt-br pt-aq"><div class="pt-hd pt-hd-t"><b>Aquisição</b></div><div class="pt-cols"><div class="pt-col"><h4 class="pt-lbl">CRM</h4>
+<details class="pt-n"><summary><img class="pt-ph" src="assets/equipe-pm3/luanna.jpg" alt=""><span class="pt-tx"><b>Luanna Braga</b></span></summary><div class="pt-more"><p>Gerencia as ações de inbound marketing, a nutrição de bases e a gestão de campanhas em CRM.</p><ul><li>Construção de fluxos de nutrição</li><li>Gestão de automações de e-mail</li><li>Gestão de campanhas em CRM</li><li class="sai">Gestão editorial do blog</li><li class="sai">Planejamento editorial de social media</li><li class="sai">Gestão do cronograma de publicações</li><li class="sai">Alinhamento com o time criativo</li></ul><a class="pt-in" href="https://www.linkedin.com/in/luanna-braga-302758143/" target="_blank" rel="noopener">LinkedIn</a></div></details>
+          </div><div class="pt-col"><h4 class="pt-lbl">Growth &amp; Performance</h4>
+<details class="pt-n lead"><summary><img class="pt-ph" src="assets/equipe-pm3/compri.jpg" alt=""><span class="pt-tx"><b>Bruno Compri</b><span class="pt-tag">Liderança</span></span></summary><div class="pt-more"><p>Coordena os canais de aquisição, com foco em mídia paga e orientação técnica para a performance das campanhas.</p><ul><li>Estratégia de mídia paga e perpétuo</li><li>Otimização de performance</li><li>Coordenação de canais de aquisição</li><li>SEO e GEO</li><li>Gestão de Afiliados</li><li class="sai">Executa o Panorama de Produto</li><li class="sai">Gestão de influenciadores</li></ul><a class="pt-in" href="https://www.linkedin.com/in/bruno-compri/" target="_blank" rel="noopener">LinkedIn</a></div></details>
+<details class="pt-n"><summary><img class="pt-ph" src="assets/equipe-pm3/edyr.jpg" alt=""><span class="pt-tx"><b>Edyr Moraes</b></span></summary><div class="pt-more"><p>Gerencia os investimentos em mídia paga, executa as campanhas e desenvolve variações criativas dos anúncios para cada canal.</p><ul><li>Gestão mensal de investimentos</li><li>Distribuição de verba por canal</li><li>Operação de Meta Ads e Google Ads</li><li>Elaboração de relatórios de performance</li><li>Desenvolvimento de peças e anúncios</li></ul><a class="pt-in" href="https://www.linkedin.com/in/edyr-moraes-82015814a/" target="_blank" rel="noopener">LinkedIn</a></div></details>
+          </div></div>
+        </div>
+      </div>
+      <p class="pt-leg"><span><i></i>Liderança</span><span><i class="r"></i>Em vermelho, a função que a pessoa deixa em 2027</span></p>
+    </div>
+
+    <p class="sub" style="margin-top:44px">Em transição no 1º trimestre de 2027</p>
+    <p class="pt-trl">Cinco frentes mudam de responsável. Em vermelho, quem deixa a frente; depois da seta, quem assume.</p>
+    <div class="trs">
+      <article class="trb am"><div class="trb-top"><h3>Stack</h3><span class="trb-st" aria-label="Em transição"></span></div><p class="trb-who"><small>Responsável</small><span class="out">Luanna + Magno</span><i class="seta" aria-hidden="true"></i><span class="in">Matheus + Farina</span></p></article>
+      <article class="trb"><div class="trb-top"><h3>Social Media</h3><span class="trb-st" aria-label="Em transição"></span></div><p class="trb-who"><small>Responsável</small><span class="out">Luanna + Magno</span><i class="seta" aria-hidden="true"></i><span class="in">Matheus + Magno</span></p></article>
+      <article class="trb"><div class="trb-top"><h3>Blog</h3><span class="trb-st" aria-label="Em transição"></span></div><p class="trb-who"><small>Responsável</small><span class="out">Compri + Luanna</span><i class="seta" aria-hidden="true"></i><span class="in">Matheus + Nathaly</span></p></article>
+      <article class="trb"><div class="trb-top"><h3>Influencers</h3><span class="trb-st" aria-label="Em transição"></span></div><p class="trb-who"><small>Responsável</small><span class="out">Compri</span><i class="seta" aria-hidden="true"></i><span class="in">Thais + Nathaly</span></p></article>
+      <article class="trb vago rx"><div class="trb-top"><h3>Panorama de Produto</h3><span class="trb-tag">Definir até março 2027</span></div><p class="trb-who"><small>Responsável</small><span class="out">Compri</span><i class="seta" aria-hidden="true"></i><span class="in">???</span></p></article>
+    </div>
+    <p class="fonte">Fonte: onboarding executivo da PM3 (página Time de Marketing PM3): nova topologia e frentes em transição.</p>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="regras" class="band dark" aria-labelledby="t-reg">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow"><i>03</i> Como funciona</p>
+      <h2 id="t-reg">O que já foi decidido <em class="s">sobre o desenho do time</em></h2>
+      <p class="sec-lead">Decisões e combinados da reunião de planejamento de 2027 e do kickoff da campanha do 1º trimestre.</p>
+    </div>
+    <div class="g3">
+      <article class="glass"><span class="k">Estrutura</span><h3>A liderança atual segue no início de 2027</h3><p>Sem reorganização no começo do ano. O foco é qualidade de execução e integração entre as áreas.</p></article>
+      <article class="glass"><span class="k">Serviços compartilhados</span><h3>CRM e Dados atendem todas as áreas</h3><p>Os times de Renan Inoue e Bárbara Campos servem Alura, Skills &amp; Go e PM3, não uma marca só.</p></article>
+      <article class="glass"><span class="k">PM3</span><h3>Branding fica separado da PM3</h3><p>A PM3 tem a própria comunicação (Thais Brazil). As demais pessoas PM3 trabalham dentro de CRM, Growth, IS e SX.</p></article>
+      <article class="glass"><span class="k">Ritos</span><h3>O comitê vira encontro informal, no máximo mensal</h3><p>Com calendário fixo. O primeiro encontro do time está marcado para 19 e 20 de janeiro.</p></article>
+      <article class="glass"><span class="k">Metas</span><h3>Cada área define os próprios KPIs</h3><p>As lideranças levaram KPIs para a reunião de coordenadores de 19/12. Os KPIs de cada área precisam estar prontos antes da reunião de janeiro.</p></article>
+      <article class="glass"><span class="k">Rotina</span><h3>Planilha mensal preenchida por todos</h3><p>Combinado da reunião de planejamento: cada área atualiza a planilha de acompanhamento todo mês.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- FONTES DA VERDADE -->
+<section id="fontes" class="truth" aria-labelledby="t-fontes">
+  <div class="wrap">
+    <p class="eyebrow">Fontes da verdade</p>
+    <h2 id="t-fontes">De onde vem cada informação</h2>
+    <p class="sec-lead"><span class="kind loc">local</span> arquivo nas pastas do projeto · <span class="kind int">leitura nossa</span> interpretação, sem fonte oficial.</p>
+    <table>
+      <thead><tr><th>Informação</th><th>Fonte</th></tr></thead>
+      <tbody>
+<tr><td>Organograma, nomes, áreas, legenda e "75 pessoas: 50 do time + 25 terceiros"</td><td><span class="kind loc">local</span><a href="../Documentos%20e%20Apresenta%C3%A7%C3%B5es/Time%20de%20Marketing%202027.jpeg">Time de Marketing 2027.jpeg</a><small>Slide 06, "Organograma Receita | 2027" · 00. DADOS ALURA / Documentos e Apresentações</small></td></tr>
+<tr><td>Contagem de posições por diretoria e por time, PM3 e TBD</td><td><span class="kind int">leitura nossa</span>Contagem das caixas do slide acima</td></tr>
+<tr><td>Liderança mantida, CRM e Dados para todas as áreas, Branding separado da PM3, comitê mensal, KPIs por área, planilha mensal</td><td><span class="kind loc">local</span><a href="../Reuni%C3%B5es/11.2026%20Planejamento%202027/Reuniao%20de%20planejamento%202027.txt">Reunião de planejamento 2027.txt</a><small>Resumo da reunião de liderança · Reuniões / 11.2026 Planejamento 2027</small></td></tr>
+<tr><td>Nome padronizado como Manuela Altoé ("Manu" no organograma e "Manuela" na reunião de campanha), CMO</td><td><span class="kind int">confirmado</span>Confirmado diretamente durante o onboarding, em 22/12/2026</td></tr>
+<tr><td>Nome padronizado como Thais Brazil (o slide do organograma escreve "Brasil")</td><td><span class="kind int">confirmado</span>Grafia usada no onboarding da PM3 e no LinkedIn dela</td></tr>
+<tr><td>Encontro de time em 19 e 20/01</td><td><span class="kind loc">local</span><a href="../Reuni%C3%B5es/11.2026%20Planejamento%202027/Planejamento2027resumido_v1%20(1)(Planilha1).csv">Planejamento2027resumido_v1.csv</a><small>Linha de eventos, janeiro</small></td></tr>
+<tr><td>Prazo dos KPIs de cada área com a Manuela Altoé</td><td><span class="kind loc">local</span><a href="../Reuni%C3%B5es/12.2026%20Campanha%20Primeiro%20Trimestre%202027/Reuniao%20de%20campanha%20T1%202027.txt">Reunião de campanha T1 2027.txt</a><small>Kickoff de 22/12 · Reuniões / 12.2026 Campanha Primeiro Trimestre 2027</small></td></tr>
+<tr><td>Topologia da PM3, funções, fotos e as cinco frentes em transição</td><td><span class="kind loc">local</span><a href="../../00.%20DADOS%20PM3/1.%20Onboarding%20Executivo/equipe-pm3.html">equipe-pm3.html</a><small>Onboarding executivo da PM3 · Nova topologia e Integração e transição</small></td></tr>
+<tr><td>Checklist de criativos das Imersões (lido, sem faixa no painel)</td><td><span class="kind loc">local</span><a href="../Notion%20Product%20Marketing/Playbook%20de%20Checklist%20Criativos%20358379bdd09b80d4a51ecaa617f3d201.md">Playbook de Checklist Criativos</a></td></tr>
+<tr><td>Imagem do hero</td><td><span class="kind int">gerada</span>Foto de objetos gerada no Magnific com a luz azul do keyvisual.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+
+<footer class="page-foot">
+  <div class="wrap"><a href="04-o-aluno-alura.html">&larr; Anterior: O aluno Alura</a><a href="06-planejamento-2027.html">Próxima: Planejamento 2027 &rarr;</a></div>
+</footer>
+
+<script>
+(function(){
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  document.querySelectorAll('[data-bars]').forEach(function(el){
+    var d=JSON.parse(el.dataset.bars), u=el.dataset.unit==null?'%':el.dataset.unit, max=Math.max.apply(null,d.map(function(r){return r[1]}));
+    el.innerHTML=d.map(function(r){return '<div class="bar"><span class="lab">'+esc(r[0])+'</span><div class="trk"><div class="f" style="width:'+(r[1]/max*100)+'%" title="'+esc(r[0])+': '+r[1]+u+'"><span>'+r[1]+u+'</span></div></div></div>'}).join('');
+  });
+})();
+</script>
+<script>
+/* topologia: montada a partir dos dados ocultos no fim da seção, para ter uma fonte só */
+(function(){
+  var tp=document.getElementById('tp'); if(!tp)return;
+  function ini(n){if(/^TBD/.test(n))return '?';var p=n.replace(/\./g,'').split(/\s+/);return (p[0][0]+(p[1]?p[1][0]:'')).toUpperCase()}
+  function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+  function txt(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
+  var root=el('div','tp-root','<span class="tp-av">MA</span><span class="tp-tx"><small>CMO</small><b>Manuela Altoé</b><span>Equipe de Marketing Alura · 75 pessoas</span></span>');
+  var tree=el('div','tp-tree');
+  document.querySelectorAll('#organograma .dir').forEach(function(d){
+    var L=d.querySelector('.lead'), area=L.querySelector('.k').textContent, nm=L.querySelector('h3').textContent, ct=L.querySelector('.ct').firstChild.textContent.trim();
+    var br=el('div','tp-br');
+    br.appendChild(el('div','tp-hd','<span class="tp-av">'+ini(nm)+'</span><span class="tp-tx"><small>'+txt(area)+'</small><b>'+txt(nm)+'</b></span><em title="posições">'+ct+'</em>'));
+    var ls=el('div','tp-list');
+    d.querySelectorAll('.team').forEach(function(t){
+      var hd=t.querySelector('.hd'), who=hd.querySelector('b').textContent, fn=hd.querySelector('span').textContent;
+      var c=(t.querySelector('.ct')||{}).textContent||'', num=(c.match(/\d+/)||[''])[0];
+      var cls='tp-n'+(hd.classList.contains('pm3')?' pm3':'')+(hd.classList.contains('tbd')?' tbd':'');
+      var x=el('details',cls), s=el('summary','','<span class="tp-av">'+ini(who)+'</span><span class="tp-tx"><b>'+txt(who)+'</b><small>'+txt(fn)+'</small></span>'+(num?'<em>'+num+'</em>':''));
+      var more=el('div','tp-more'), m=t.querySelector('.mbs'), p=t.querySelector('p');
+      more.innerHTML=m?'<div class="mbs">'+m.innerHTML+'</div>':(p?'<p>'+txt(p.textContent)+'</p>':'');
+      x.append(s,more); ls.appendChild(x);
+    });
+    br.appendChild(ls); tree.appendChild(br);
+  });
+  tp.append(root,tree);
+})();
+</script>
+</body>
+</html>

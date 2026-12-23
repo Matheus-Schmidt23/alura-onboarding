@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roteiro de coleta | Alura · Onboarding Executivo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@300;400;500;600&family=Roboto+Flex:opsz,wght@8..144,300;8..144,400;8..144,500;8..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pagina.css">
+<style>
+.intro{padding:clamp(48px,7vw,88px) 0 clamp(28px,4vw,44px);background:var(--blue-universe);position:relative;overflow:hidden}
+.intro::after{content:"";position:absolute;right:-8%;top:-60%;width:min(55vw,640px);aspect-ratio:1;border-radius:50%;border:1px solid rgba(122,159,240,.2);box-shadow:0 0 0 70px rgba(122,159,240,.03)}
+.intro .wrap{position:relative;z-index:1}
+.intro h1{font-size:clamp(34px,4.4vw,58px)}
+.intro .lead{font-size:17px;line-height:1.65;color:rgba(255,255,255,.82);max-width:720px;margin:0 0 22px;font-weight:300}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.how div{border-top:1px solid rgba(122,159,240,.4);padding-top:12px;font-size:14px;color:rgba(255,255,255,.78);line-height:1.5}
+.how b{display:block;color:#fff;font-family:var(--display);font-weight:500;font-size:15px;margin-bottom:2px}
+.toolbar{position:sticky;top:64px;z-index:20;background:rgba(244,245,246,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.toolbar .wrap{display:flex;align-items:center;gap:14px;height:58px;color:var(--ink);font-size:13.5px}
+.toolbar .prog{flex:1;display:flex;align-items:center;gap:12px}
+.toolbar .meter{flex:0 1 220px;height:6px;border-radius:6px;background:var(--line);overflow:hidden}
+.toolbar .meter i{display:block;height:100%;width:0;background:var(--tech-blue);transition:width .3s}
+.toolbar .saved{color:var(--muted)}
+.toolbar .btn{padding:9px 14px;font-size:13px}
+.btn.light{background:#fff;color:var(--tech-blue);box-shadow:inset 0 0 0 1.5px var(--tech-blue)}
+.btn.light:hover{background:var(--tint)}
+.part{padding:clamp(48px,6vw,80px) 0;border-bottom:1px solid var(--line)}
+.part.snow{background:var(--snow)}
+.part .head{display:flex;gap:18px;align-items:flex-start;margin-bottom:26px}
+.part .badge{flex:none;width:52px;height:52px;border-radius:50%;background:var(--tech-blue);color:#fff;display:grid;place-items:center;font-family:var(--display);font-weight:300;font-size:22px}
+.part h2{font-size:clamp(26px,3vw,38px);margin:0 0 6px;color:var(--ink)}
+.part .why{margin:0;font-size:15px;line-height:1.6;color:var(--muted);max-width:760px}
+.conf{display:inline-flex;align-items:center;gap:6px;font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:var(--deep-blue);color:#fff;margin-left:8px;vertical-align:4px}
+.q{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin-bottom:14px}
+.q label,.q .lbl{display:block;font-family:var(--display);font-weight:500;font-size:16.5px;color:var(--ink);margin-bottom:4px;line-height:1.35}
+.q label .num,.q .lbl .num{color:var(--tech-blue);margin-right:6px}
+.q .hint{display:block;font-size:13.5px;color:var(--muted);margin-bottom:12px;line-height:1.5}
+textarea,input[type=text]{width:100%;font:inherit;font-size:14.5px;color:var(--ink);border:1.5px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--snow);resize:vertical;transition:border-color .2s,background .2s}
+textarea{min-height:84px;line-height:1.5}
+textarea:focus,input[type=text]:focus{outline:none;border-color:var(--tech-blue);background:#fff}
+.rows{display:grid;gap:8px}
+.row{display:grid;gap:8px;align-items:start}
+.row.team{grid-template-columns:1.2fr 1.2fr 1fr .7fr 36px}
+.row.meta{grid-template-columns:1.4fr .8fr .8fr 1.4fr 36px}
+.row.front{grid-template-columns:1fr 1.6fr 1fr .8fr .7fr 36px}
+.row.cal{grid-template-columns:.7fr 1.4fr 1.4fr 36px}
+.row.hdr{font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.row .x{width:36px;height:40px;border:0;border-radius:8px;background:transparent;color:var(--gray-fog);cursor:pointer;font-size:18px}
+.row .x:hover{background:var(--tint);color:var(--tech-blue)}
+.add{margin-top:10px;font-family:var(--body);font-weight:500;font-size:13.5px;color:var(--tech-blue);background:none;border:1.5px dashed var(--blue-300);border-radius:8px;padding:9px 14px;cursor:pointer}
+.add:hover{background:var(--tint)}
+.gcard{border:1px solid var(--line);border-left:3px solid var(--tech-blue);border-radius:10px;padding:16px 16px 12px;margin-bottom:12px;background:#fff;position:relative}
+.gcard .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gcard .f{display:block}
+.gcard .f span{display:block;font-size:12px;font-weight:500;color:var(--muted);margin-bottom:4px}
+.gcard textarea{min-height:60px}
+.gcard select{width:100%;font:inherit;font-size:14px;border:1.5px solid var(--line);border-radius:8px;padding:9px 10px;background:var(--snow);color:var(--ink)}
+.gcard .x{position:absolute;top:8px;right:8px}
+.gcard h4{margin:0 0 12px;font-family:var(--display);font-weight:500;font-size:15px;color:var(--tech-blue)}
+.ctx{font-size:13px;color:var(--deep-blue);background:var(--tint);border-radius:8px;padding:10px 12px;margin:0 0 12px;line-height:1.5}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;background:var(--new-black);color:#fff;font-family:var(--display);font-weight:500;font-size:14px;padding:12px 20px;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.4);transition:.3s;z-index:50;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:800px){
+  .how{grid-template-columns:1fr}
+  .row.team,.row.meta,.row.front,.row.cal{grid-template-columns:1fr 36px}
+  .row.team>*:not(.x),.row.meta>*:not(.x),.row.front>*:not(.x),.row.cal>*:not(.x){grid-column:1}
+  .row.team .x,.row.meta .x,.row.front .x,.row.cal .x{grid-column:2;grid-row:1}
+  .row.hdr{display:none}
+  .gcard .grid2{grid-template-columns:1fr}
+  .toolbar .meter,.toolbar .saved{display:none}
+}
+@media print{.site-head,.toolbar,.add,.x{display:none!important}.intro{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Alura"><img src="assets/alura-logo-branco.svg" alt="Alura"></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#equipe">Equipe</a>
+      <a href="#gargalos">Gargalos</a>
+      <a href="#planejamento">Planejamento</a>
+      <a href="#pendencias">Pendências</a>
+    </nav>
+    <a class="back" href="index.html">&larr; Menu do onboarding</a>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="wrap">
+    <p class="kicker">Roteiro de coleta · Onboarding Executivo</p>
+    <h1>O que falta para fechar os <em class="s">três últimos cards</em></h1>
+    <p class="lead">São perguntas para Equipe de Marketing 2027, Mapeamento de Gargalos e Planejamento 2027, mais as pendências das páginas que já estão prontas. Responda o que souber. Campo em branco vira "a completar" na página.</p>
+    <div class="how">
+      <div><b>1 · Preencha aos poucos</b>As respostas ficam salvas neste navegador enquanto você escreve.</div>
+      <div><b>2 · Pode delegar</b>Envie este arquivo para quem tem a informação. Cada pessoa preenche a parte dela e exporta.</div>
+      <div><b>3 · Exporte e devolva</b>"Baixar respostas" gera um arquivo .md. Salve em <code>00. DADOS ALURA</code> e me avise.</div>
+    </div>
+  </div>
+</section>
+
+<div class="toolbar">
+  <div class="wrap">
+    <div class="prog"><span id="pct">0 de 0 respondidas</span><span class="meter"><i id="bar"></i></span><span class="saved" id="saved"></span></div>
+    <button class="btn light" type="button" id="copy">Copiar</button>
+    <button class="btn primary" type="button" id="dl">Baixar respostas</button>
+  </div>
+</div>
+
+<main id="form">
+
+<!-- ================= A · EQUIPE ================= -->
+<section id="equipe" class="part">
+  <div class="wrap">
+    <div class="head"><span class="badge">A</span><div><h2>Equipe de Marketing 2027</h2><p class="why">Vira o card 05: quem faz parte do time, como as frentes se organizam e o que muda para 2027. Na PM3, essa página teve organograma, fotos e a explicação da transição.</p></div></div>
+
+    <div class="q"><label for="a1"><span class="num">A1</span>Quem lidera o Marketing da Alura em 2027, e a quem essa pessoa responde?</label><span class="hint">Nome, cargo e liderança acima, na Alura e no Grupo Alun.</span><textarea id="a1" data-q="A1 · Liderança do Marketing e reporte"></textarea></div>
+
+    <div class="q"><span class="lbl"><span class="num">A2</span>Quem faz parte do time?</span><span class="hint">Uma linha por pessoa. Inclua quem entra em 2027 e marque vagas abertas como "a contratar". Fotos: salve em <code>assets/</code> como <code>equipe-nome.jpg</code>.</span>
+      <div class="rows" data-table="A2 · Time" data-cols="Nome|Cargo|Frente|Na Alura desde" data-cls="team">
+        <div class="row team hdr"><span>Nome</span><span>Cargo</span><span>Frente</span><span>Desde</span><span></span></div>
+      </div>
+      <button class="add" type="button" data-add="A2 · Time">+ adicionar pessoa</button>
+    </div>
+
+    <div class="q"><span class="lbl"><span class="num">A3</span>Como as frentes se organizam?</span><span class="hint">Exemplos de frentes: Performance e Aquisição, Conteúdo e Social, CRM e Lifecycle, Marca e Comunicação, B2B, Eventos e Comunidade, Dados e Growth. Use as que existem de fato.</span>
+      <div class="rows" data-table="A3 · Frentes" data-cols="Frente|O que entrega|Responsável|Pessoas|Metas principais" data-cls="front">
+        <div class="row front hdr"><span>Frente</span><span>O que entrega</span><span>Responsável</span><span>Pessoas</span><span>Metas</span><span></span></div>
+      </div>
+      <button class="add" type="button" data-add="A3 · Frentes">+ adicionar frente</button>
+    </div>
+
+    <div class="q"><label for="a4"><span class="num">A4</span>O que muda na estrutura de 2026 para 2027?</label><span class="hint">Integrações com Grupo Alun, Alun Business ou PM3, áreas centralizadas, entradas e saídas, novas frentes.</span><textarea id="a4" data-q="A4 · Mudanças 2026 → 2027"></textarea></div>
+
+    <div class="q"><label for="a5"><span class="num">A5</span>Com quais áreas o Marketing trabalha mais, e quais são os rituais?</label><span class="hint">Produto, Vendas B2B, Escola e conteúdo, Dados, Atendimento. Reuniões semanais, comitês, rituais de resultado.</span><textarea id="a5" data-q="A5 · Interfaces e rituais"></textarea></div>
+
+    <div class="q"><label for="a6"><span class="num">A6</span>Quais agências e parceiros apoiam o time, e o que cada um faz?</label><span class="hint">Mídia, criação, influência, assessoria de imprensa, eventos.</span><textarea id="a6" data-q="A6 · Agências e parceiros"></textarea></div>
+
+    <div class="q"><label for="a7"><span class="num">A7</span>Quais ferramentas o time usa no dia a dia?</label><span class="hint">CRM, automação, analytics, BI, gestão de projetos, IA.</span><textarea id="a7" data-q="A7 · Ferramentas"></textarea></div>
+
+    <div class="q"><label for="a8"><span class="num">A8</span>Headcount e orçamento de Marketing para 2027 <span class="conf">Confidencial</span></label><span class="hint">Só se puder compartilhar. Esse dado entra na página com selo de confidencial.</span><textarea id="a8" data-q="A8 · Headcount e orçamento 2027"></textarea></div>
+  </div>
+</section>
+
+<!-- ================= B · GARGALOS ================= -->
+<section id="gargalos" class="part snow">
+  <div class="wrap">
+    <div class="head"><span class="badge">B</span><div><h2>Mapeamento de Gargalos <span class="conf">Confidencial</span></h2><p class="why">Vira o card 07: onde travamos hoje, com evidência, impacto e dono, e uma matriz de impacto × esforço para orientar o Planejamento 2027.</p></div></div>
+
+    <div class="q"><label for="b1"><span class="num">B1</span>Como é o funil B2C hoje, com os números de 2026?</label><span class="hint">Visitas → leads → assinaturas → renovação. Taxas de conversão, CAC, ticket médio, churn ou renovação por plano. Onde o funil mais perde gente?</span><textarea id="b1" data-q="B1 · Funil B2C 2026"></textarea></div>
+
+    <div class="q"><label for="b2"><span class="num">B2</span>E o funil B2B?</label><span class="hint">Geração de leads, ciclo de venda, conversão, ticket, renovação de contratos e como a venda se divide com a Alun Business.</span><textarea id="b2" data-q="B2 · Funil B2B 2026"></textarea></div>
+
+    <div class="q"><span class="lbl"><span class="num">B3</span>Quais são os principais gargalos?</span><span class="hint">Um cartão por gargalo, de preferência entre 5 e 8. Pense em aquisição, conversão, retenção, B2B, marca, operação interna e dados.</span>
+      <p class="ctx">Para comparar: na pesquisa Katalisis, 62% dos ex-alunos saíram por custo, só 12% falaram com o suporte antes de cancelar, 41% de quem nunca usou a comunidade não sabia que ela existia, e o site mostra números diferentes de cursos e de empresas em cada página.</p>
+      <div id="gargs" data-cards="B3 · Gargalos"></div>
+      <button class="add" type="button" id="addG">+ adicionar gargalo</button>
+    </div>
+
+    <div class="q"><label for="b4"><span class="num">B4</span>O que já foi tentado e não funcionou?</label><span class="hint">Para não repetir em 2027.</span><textarea id="b4" data-q="B4 · O que já foi tentado"></textarea></div>
+
+    <div class="q"><label for="b5"><span class="num">B5</span>O que parece gargalo, mas não é?</label><span class="hint">Mitos internos ou problemas que já estão resolvidos.</span><textarea id="b5" data-q="B5 · Falsos gargalos"></textarea></div>
+  </div>
+</section>
+
+<!-- ================= C · PLANEJAMENTO ================= -->
+<section id="planejamento" class="part">
+  <div class="wrap">
+    <div class="head"><span class="badge">C</span><div><h2>Planejamento 2027</h2><p class="why">Vira o card 06. Na PM3, essa página teve tese, metas, três frentes e o calendário do ano.</p></div></div>
+
+    <div class="q"><label for="c1"><span class="num">C1</span>Qual é a tese de 2027, em uma ou duas frases?</label><span class="hint">A aposta central do ano. Exemplo de formato: "Carreira em produto não é um curso, é uma jornada" (tese da PM3).</span><textarea id="c1" data-q="C1 · Tese 2027"></textarea></div>
+
+    <div class="q"><span class="lbl"><span class="num">C2</span>Quais são as metas?</span><span class="hint">Receita B2C e B2B, base de assinantes, novas assinaturas, renovação, CAC, NPS, leads B2B. Coloque o realizado de 2026 ao lado da meta.</span>
+      <div class="rows" data-table="C2 · Metas" data-cols="Indicador|Realizado 2026|Meta 2027|Observação" data-cls="meta">
+        <div class="row meta hdr"><span>Indicador</span><span>2026</span><span>Meta 2027</span><span>Observação</span><span></span></div>
+      </div>
+      <button class="add" type="button" data-add="C2 · Metas">+ adicionar indicador</button>
+    </div>
+
+    <div class="q"><label for="c3"><span class="num">C3</span>Quais são as frentes estratégicas (3 a 5)?</label><span class="hint">Para cada frente: objetivo, iniciativas principais, indicador de sucesso, responsável e prazo. Quais gargalos da parte B ela resolve?</span><textarea id="c3" data-q="C3 · Frentes estratégicas" style="min-height:160px"></textarea></div>
+
+    <div class="q"><span class="lbl"><span class="num">C4</span>Como fica o calendário do ano?</span><span class="hint">Campanhas e datas-chave: volta às aulas, Imersões, IA Conference, Black Friday, lançamentos de planos e produtos, eventos do Grupo Alun.</span>
+      <div class="rows" data-table="C4 · Calendário" data-cols="Mês / período|Campanha ou marco|Objetivo" data-cls="cal">
+        <div class="row cal hdr"><span>Quando</span><span>Campanha ou marco</span><span>Objetivo</span><span></span></div>
+      </div>
+      <button class="add" type="button" data-add="C4 · Calendário">+ adicionar marco</button>
+    </div>
+
+    <div class="q"><label for="c5"><span class="num">C5</span>Que lançamentos e mudanças de oferta estão previstos?</label><span class="hint">Novos planos, mudanças de preço, oferta para ex-alunos, novas carreiras de IA, produtos B2B.</span><textarea id="c5" data-q="C5 · Lançamentos e mudanças de oferta"></textarea></div>
+
+    <div class="q"><label for="c6"><span class="num">C6</span>Como fica o orçamento e o mix de canais em 2027, comparado a 2026? <span class="conf">Confidencial</span></label><span class="hint">Mídia paga por canal, conteúdo, eventos, influência, CRM.</span><textarea id="c6" data-q="C6 · Orçamento e mix de canais"></textarea></div>
+
+    <div class="q"><label for="c7"><span class="num">C7</span>Quais são os riscos e as dependências?</label><span class="hint">De outras áreas, do grupo, de tecnologia, do mercado.</span><textarea id="c7" data-q="C7 · Riscos e dependências"></textarea></div>
+
+    <div class="q"><label for="c8"><span class="num">C8</span>O que vamos parar de fazer em 2027?</label><span class="hint">Canais, campanhas, submarcas ou rotinas que saem.</span><textarea id="c8" data-q="C8 · O que paramos de fazer"></textarea></div>
+
+    <div class="q"><label for="c9"><span class="num">C9</span>Como o plano vai ser acompanhado?</label><span class="hint">Rituais de resultado, dashboards e quem apresenta para quem.</span><textarea id="c9" data-q="C9 · Acompanhamento"></textarea></div>
+  </div>
+</section>
+
+<!-- ================= D · PENDÊNCIAS ================= -->
+<section id="pendencias" class="part snow">
+  <div class="wrap">
+    <div class="head"><span class="badge">D</span><div><h2>Pendências das páginas prontas</h2><p class="why">Pontos que o site não respondeu ou em que se contradiz. Hoje aparecem como "a completar" nos cards 01 a 03.</p></div></div>
+
+    <div class="q"><label for="d1"><span class="num">D1</span>Quais são os números oficiais da Alura?</label><span class="hint">O site diverge: cursos aparecem como 2.236 e como 2.326, e empresas atendidas como +9 mil e como +13 mil. Inclua também, se houver, o número de assinantes ativos e de alunos e a data de referência.</span><textarea id="d1" data-q="D1 · Números oficiais"></textarea></div>
+
+    <div class="q"><label for="d2"><span class="num">D2</span>Quem são as lideranças da Alura hoje?</label><span class="hint">Cargo atual de Guilherme Silveira e os líderes de Marketing, Produto, Conteúdo e B2B.</span><textarea id="d2" data-q="D2 · Lideranças"></textarea></div>
+
+    <div class="q"><label for="d3"><span class="num">D3</span>Quanto custa cada plano, e o que significa o "24"? <span class="done-tag" style="display:inline-block;margin-left:8px;padding:2px 9px;border-radius:99px;background:#67FE85;color:#0C0C0E;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;vertical-align:2px">Respondida</span></label><span class="hint">Preço de lista e preço praticado de Plus, Pro e Ultra Lab, em 1 e 2 anos. O que é o "24" em "Plus 24"?</span><textarea id="d3" data-q="D3 · Preços e nomes dos planos" rows="7">Respondida pelo site (alura.com.br/planos-cursos-online, lido em 22/12/2026, com a oferta vigente).
+1 ano (15% OFF): Plus de 12x R$ 122,00 por 12x R$ 103,70 · Pro de 12x R$ 161,00 por 12x R$ 136,85 · Ultra Lab de 12x R$ 320,00 por 12x R$ 272,00.
+2 anos (30% OFF): Plus 24 de 12x R$ 244,00 por 12x R$ 170,80 · Pro 24 de 12x R$ 322,00 por 12x R$ 225,40 · Ultra Lab 24 de 12x R$ 640,00 por 12x R$ 448,00.
+O "24" indica o plano de 2 anos (24 meses). Ver página 03, seção Planos.</textarea></div>
+
+    <div class="q"><label for="d4"><span class="num">D4</span>Quais marcas estão ativas?</label><span class="hint">O que é a Lumina? Alura+ e Scuba Dev ainda existem? Falta alguma frente na página 02?</span><textarea id="d4" data-q="D4 · Marcas ativas"></textarea></div>
+
+    <div class="q"><label for="d5"><span class="num">D5</span>Alguma correção nas páginas 01 a 04?</label><span class="hint">Qualquer dado, nome ou leitura que esteja errado ou desatualizado.</span><textarea id="d5" data-q="D5 · Correções"></textarea></div>
+
+    <div class="q"><label for="d6"><span class="num">D6</span>Quem respondeu este roteiro?</label><span class="hint">Nome e área de quem preencheu cada parte, para eu saber a quem perguntar se surgir dúvida.</span><input type="text" id="d6" data-q="D6 · Quem respondeu"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="page-foot">
+  <div class="wrap"><span>Alura · Onboarding Executivo · Roteiro de coleta</span><a href="index.html">Voltar ao menu &rarr;</a></div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var KEY='alura-onboarding-roteiro-v1';
+  var state={}; try{state=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+  var toast=document.getElementById('toast'),tt;
+  function show(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},2200)}
+  function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+
+  /* tabelas repetíveis */
+  var tables={};
+  document.querySelectorAll('[data-table]').forEach(function(t){tables[t.dataset.table]=t});
+  function addRow(name,vals){
+    var t=tables[name], cols=t.dataset.cols.split('|'), r=document.createElement('div');
+    r.className='row '+t.dataset.cls;
+    r.innerHTML=cols.map(function(c,i){return '<input type="text" aria-label="'+esc(c)+'" placeholder="'+esc(c)+'" value="'+esc(vals?vals[i]:'')+'">'}).join('')+'<button class="x" type="button" aria-label="Remover linha">&times;</button>';
+    t.appendChild(r);
+  }
+  document.querySelectorAll('[data-add]').forEach(function(b){b.addEventListener('click',function(){addRow(b.dataset.add);save()})});
+  Object.keys(tables).forEach(function(n){var rows=(state.tables||{})[n]; if(rows&&rows.length){rows.forEach(function(v){addRow(n,v)})}else{addRow(n);addRow(n)}});
+
+  /* cartões de gargalo */
+  var gWrap=document.getElementById('gargs');
+  var G=[['titulo','Gargalo (título curto)','text'],['area','Onde aparece','sel:Aquisição|Conversão|Retenção e renovação|B2B|Marca e posicionamento|Operação interna|Dados e tecnologia|Outro'],['descricao','O que acontece','ta'],['evidencia','Evidência (dado, relatório, exemplo)','ta'],['causa','Causa provável','ta'],['impacto','Impacto','sel:Alto|Médio|Baixo'],['esforco','Esforço para resolver','sel:Alto|Médio|Baixo'],['dono','Dono','text']];
+  function addG(v){
+    v=v||{}; var c=document.createElement('div'); c.className='gcard';
+    var h='<h4>Gargalo</h4><button class="x" type="button" aria-label="Remover gargalo" style="width:36px;height:36px;border:0;border-radius:8px;background:transparent;color:var(--gray-fog);cursor:pointer;font-size:18px">&times;</button><div class="grid2">';
+    G.forEach(function(f){
+      var val=v[f[0]]||'', inner;
+      if(f[2]==='ta') inner='<textarea data-k="'+f[0]+'">'+esc(val)+'</textarea>';
+      else if(f[2].indexOf('sel:')===0) inner='<select data-k="'+f[0]+'"><option value="">—</option>'+f[2].slice(4).split('|').map(function(o){return '<option'+(o===val?' selected':'')+'>'+o+'</option>'}).join('')+'</select>';
+      else inner='<input type="text" data-k="'+f[0]+'" value="'+esc(val)+'">';
+      h+='<label class="f"'+(f[2]==='ta'?' style="grid-column:span 1"':'')+'><span>'+f[1]+'</span>'+inner+'</label>';
+    });
+    c.innerHTML=h+'</div>'; gWrap.appendChild(c); renum();
+  }
+  function renum(){[].forEach.call(gWrap.children,function(c,i){c.querySelector('h4').textContent='Gargalo '+(i+1)})}
+  document.getElementById('addG').addEventListener('click',function(){addG();save()});
+  (state.gargalos&&state.gargalos.length?state.gargalos:[{},{},{}]).forEach(addG);
+
+  /* campos simples */
+  document.querySelectorAll('[data-q]').forEach(function(el){if(state.f&&state.f[el.id])el.value=state.f[el.id]});
+
+  /* remover linha/cartão */
+  document.getElementById('form').addEventListener('click',function(e){
+    var x=e.target.closest('.x'); if(!x)return;
+    var box=x.closest('.row,.gcard'); if(box){box.remove();renum();save()}
+  });
+
+  function collect(){
+    var s={f:{},tables:{},gargalos:[]};
+    document.querySelectorAll('[data-q]').forEach(function(el){s.f[el.id]=el.value});
+    Object.keys(tables).forEach(function(n){s.tables[n]=[].map.call(tables[n].querySelectorAll('.row:not(.hdr)'),function(r){return [].map.call(r.querySelectorAll('input'),function(i){return i.value})})});
+    [].forEach.call(gWrap.children,function(c){var o={};c.querySelectorAll('[data-k]').forEach(function(i){o[i.dataset.k]=i.value});s.gargalos.push(o)});
+    return s;
+  }
+  var savedEl=document.getElementById('saved'),st;
+  function save(){
+    state=collect();
+    try{localStorage.setItem(KEY,JSON.stringify(state));savedEl.textContent='Salvo '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})}catch(e){savedEl.textContent='Não foi possível salvar neste navegador'}
+    progress();
+  }
+  function progress(){
+    var total=0,done=0;
+    document.querySelectorAll('[data-q]').forEach(function(el){total++;if(el.value.trim())done++});
+    Object.keys(tables).forEach(function(n){total++;if(((state.tables||{})[n]||[]).some(function(r){return r.some(function(v){return v.trim()})}))done++});
+    total++; if((state.gargalos||[]).some(function(g){return (g.titulo||'').trim()}))done++;
+    document.getElementById('pct').textContent=done+' de '+total+' respondidas';
+    document.getElementById('bar').style.width=(done/total*100)+'%';
+  }
+  document.getElementById('form').addEventListener('input',function(){clearTimeout(st);st=setTimeout(save,400)});
+  document.getElementById('form').addEventListener('change',save);
+
+  /* exportar em Markdown */
+  function md(){
+    var s=collect(), out=['# Onboarding Executivo Alura · Respostas do roteiro','','Exportado em '+new Date().toLocaleString('pt-BR'),''];
+    var parts={A:'Equipe de Marketing 2027',B:'Mapeamento de Gargalos (confidencial)',C:'Planejamento 2027',D:'Pendências das páginas prontas'}, cur='';
+    var items=[];
+    document.querySelectorAll('[data-q],[data-table],[data-cards]').forEach(function(el){items.push(el)});
+    items.forEach(function(el){
+      var name=el.dataset.q||el.dataset.table||el.dataset.cards, p=name.charAt(0);
+      if(p!==cur){cur=p;out.push('','## '+p+' · '+parts[p],'')}
+      out.push('### '+name);
+      if(el.dataset.q){out.push(el.value.trim()||'_(sem resposta)_','')}
+      else if(el.dataset.table){
+        var cols=el.dataset.cols.split('|'), rows=(s.tables[name]||[]).filter(function(r){return r.some(function(v){return v.trim()})});
+        if(!rows.length){out.push('_(sem resposta)_','');return}
+        out.push('| '+cols.join(' | ')+' |','|'+cols.map(function(){return '---'}).join('|')+'|');
+        rows.forEach(function(r){out.push('| '+r.map(function(v){return v.replace(/\|/g,'/')}).join(' | ')+' |')}); out.push('');
+      } else {
+        var gs=s.gargalos.filter(function(g){return Object.keys(g).some(function(k){return (g[k]||'').trim()})});
+        if(!gs.length){out.push('_(sem resposta)_','');return}
+        gs.forEach(function(g,i){out.push('**'+(i+1)+'. '+(g.titulo||'Sem título')+'**');G.slice(1).forEach(function(f){if((g[f[0]]||'').trim())out.push('- '+f[1]+': '+g[f[0]].trim().replace(/\n+/g,' '))});out.push('')});
+      }
+    });
+    return out.join('\n');
+  }
+  document.getElementById('dl').addEventListener('click',function(){
+    var b=new Blob([md()],{type:'text/markdown;charset=utf-8'}), a=document.createElement('a');
+    a.href=URL.createObjectURL(b); a.download='respostas-roteiro-onboarding-alura.md'; document.body.appendChild(a); a.click(); a.remove();
+    show('Arquivo gerado. Salve em 00. DADOS ALURA.');
+  });
+  document.getElementById('copy').addEventListener('click',function(){
+    var t=md();
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){show('Respostas copiadas. Cole no chat ou num documento.')},function(){show('Não foi possível copiar. Use "Baixar respostas".')});
+  });
+  progress();
+})();
+</script>
+</body>
+</html>

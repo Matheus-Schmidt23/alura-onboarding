@@ -1,0 +1,9 @@
+# Imagens descartadas (não usadas nas páginas)
+_antigas-3d/
+_antigas-com-pessoas/
+_fonte/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
