@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script src="assets/gate.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Entrar | Alura · Onboarding Executivo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@300;400;500;600;700&family=Roboto+Flex:opsz,wght@8..144,300;8..144,400;8..144,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font-family:"Roboto Flex",system-ui,sans-serif;color:#fff;background:#010C53;display:grid;place-items:center;padding:24px;overflow:hidden;position:relative}
+body::before,body::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+body::before{width:900px;height:900px;right:-300px;top:-380px;background:radial-gradient(circle,rgba(31,83,229,.55),transparent 62%)}
+body::after{width:620px;height:620px;left:-240px;bottom:-280px;border:1px solid rgba(122,159,240,.22)}
+.card{position:relative;z-index:1;width:min(420px,100%);padding:40px 36px 34px;border-radius:24px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px);box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.card img{height:30px;display:block;margin-bottom:34px}
+.k{font-family:"Encode Sans",sans-serif;font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#67FE85;margin:0 0 10px}
+h1{font-family:"Encode Sans",sans-serif;font-weight:300;font-size:32px;letter-spacing:-.03em;line-height:1.1;margin:0 0 8px}
+p.lead{margin:0 0 28px;color:rgba(255,255,255,.7);font-size:15px;font-weight:300}
+label{display:block;font-size:12.5px;font-weight:500;color:rgba(255,255,255,.75);margin-bottom:8px}
+.f{position:relative}
+input{width:100%;font:inherit;font-size:16px;color:#fff;padding:14px 48px 14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(1,12,83,.55);outline:none;transition:border-color .2s,box-shadow .2s}
+input:focus{border-color:#7A9FF0;box-shadow:0 0 0 4px rgba(122,159,240,.2)}
+.eye{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;border-radius:8px;background:transparent;color:rgba(255,255,255,.6);cursor:pointer;display:grid;place-items:center}
+.eye:hover{color:#fff;background:rgba(255,255,255,.08)}
+button.go{width:100%;margin-top:18px;font:inherit;font-family:"Encode Sans",sans-serif;font-weight:600;font-size:15px;padding:14px;border:0;border-radius:12px;background:#0429BC;color:#fff;cursor:pointer;transition:background .2s,transform .2s}
+button.go:hover{background:#1F53E5;transform:translateY(-1px)}
+.err{min-height:20px;margin:12px 0 0;font-size:13px;color:#FF9C9C}
+.shake{animation:sh .35s}
+@keyframes sh{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+</style>
+</head>
+<body>
+<main class="card">
+  <img src="assets/alura-logo-branco.svg" alt="Alura">
+  <p class="k">Onboarding Executivo</p>
+  <h1>Acesso restrito</h1>
+  <p class="lead">Digite a senha para abrir o painel.</p>
+  <form id="f" autocomplete="off">
+    <label for="pw">Senha</label>
+    <div class="f">
+      <input id="pw" type="password" required autofocus>
+      <button type="button" class="eye" id="eye" aria-label="Mostrar senha"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+    </div>
+    <button class="go" type="submit">Entrar</button>
+    <p class="err" id="err" role="alert"></p>
+  </form>
+</main>
+<script>
+var HASH='d45878542c1b8bea7d7579286228f92ec1829c987f02e25ec4d8f028e73b5654';
+var f=document.getElementById('f'),pw=document.getElementById('pw'),err=document.getElementById('err');
+function next(){var n=new URLSearchParams(location.search).get('next')||'index.html';return /^[\w.\-]+\.html(#[\w\-]*)?$/.test(n)?n:'index.html';}
+if(aoAuth.get())location.replace(next());
+document.getElementById('eye').onclick=function(){pw.type=pw.type==='password'?'text':'password';pw.focus();};
+f.onsubmit=async function(e){
+  e.preventDefault();
+  if(!(window.crypto&&crypto.subtle)){err.textContent='Este navegador não consegue verificar a senha.';return;}
+  var buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pw.value));
+  var h=Array.from(new Uint8Array(buf)).map(function(b){return b.toString(16).padStart(2,'0')}).join('');
+  if(h===HASH){aoAuth.set();location.replace(next());}
+  else{err.textContent='Senha incorreta. Tente de novo.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');pw.select();}
+};
+</script>
+</body>
+</html>
