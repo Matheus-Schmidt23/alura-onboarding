@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@300;400;500;600&family=Roboto+Flex:opsz,wght@8..144,300;8..144,400;8..144,500;8..144,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/pagina.css?v=57">
+<link rel="stylesheet" href="assets/pagina.css?v=62">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -627,14 +627,35 @@
       <div class="top"><span>Ultra Lab</span><b>Luri Vision ilimitada</b><p>Sem limite de uso</p></div>
     </div>
     <p class="fonte">A Luri também é oferecida aos times na Alura para Empresas (faixa 05).</p>
+    <p class="sub" style="margin-top:44px">As expressões da Luri</p>
+    <p class="lu-note"><b>Concept art</b><span>Estas imagens da mascote são apenas um estudo de conceito. A arte final ainda será desenvolvida pela equipe de design.</span></p>
+    <div class="lu-sl">
+      <button class="lu-ar prev" type="button" aria-label="Expressões anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="lu-gal" tabindex="0" role="group" aria-label="Expressões da Luri">
+      <figure><img src="assets/img/luri/01_neutra.jpg" alt="Luri, expressão Neutra (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Neutra</b><span>Padrão no chat. Atenta, disponível.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/02_feliz.jpg" alt="Luri, expressão Feliz (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Feliz</b><span>Exercício certo, conquista.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/03_pensando.jpg" alt="Luri, expressão Pensando (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Pensando</b><span>Processando, carregando.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/04_curiosa.jpg" alt="Luri, expressão Curiosa (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Curiosa</b><span>Pede esclarecimento.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/05_surpresa.jpg" alt="Luri, expressão Surpresa (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Surpresa</b><span>Novidade, destaque.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/06_concentrada.jpg" alt="Luri, expressão Concentrada (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Concentrada</b><span>Tarefa longa, modo foco.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/07_piscadela.jpg" alt="Luri, expressão Piscadela (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Piscadela</b><span>Dica, easter egg.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/08_empatica.jpg" alt="Luri, expressão Empática (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Empática</b><span>Erro do aluno, acolhimento.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/09_standby.jpg" alt="Luri, expressão Standby (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Standby</b><span>Inatividade, descanso.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/10_ops.jpg" alt="Luri, expressão Ops (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Ops</b><span>Falha do sistema, "deu ruim".</span></figcaption></figure>
+      <figure><img src="assets/img/luri/11_confusa.jpg" alt="Luri, expressão Confusa (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Confusa</b><span>Não entendi, reformule.</span></figcaption></figure>
+      <figure><img src="assets/img/luri/12_encantada.jpg" alt="Luri, expressão Encantada (concept art)" width="800" height="800" loading="lazy"><figcaption><b>Encantada</b><span>Elogio, solução brilhante.</span></figcaption></figure>
+      </div>
+      <button class="lu-ar next" type="button" aria-label="Próximas expressões"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
   </div>
 </section>
 
 <!-- FONTES DA VERDADE -->
 <section id="fontes" class="truth" aria-labelledby="t-fontes">
   <div class="wrap">
-    <p class="eyebrow">Fontes da verdade</p>
-    <h2 id="t-fontes">De onde vem cada informação</h2>
+    <details class="ft">
+      <summary><span id="t-fontes">Fontes da verdade</span><small>De onde vem cada informação</small><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></summary>
+    <div class="ft-body">
     <p class="sec-lead">Páginas lidas em 21/12/2026 e 23/12/2026; pastas do Notion lidas em 22/12/2026. <span class="kind">site</span> página pública · <span class="kind loc">local</span> arquivo nas pastas do projeto · <span class="kind int">leitura nossa</span> interpretação, sem fonte oficial.</p>
     <table>
       <thead><tr><th>Informação</th><th>Fonte</th></tr></thead>
@@ -675,10 +696,12 @@
 <tr><td>Alura Stars: frase e nomes</td><td><span class="kind">site</span><a href="https://www.alura.com.br/stars" target="_blank" rel="noopener">alura.com.br/stars</a></td></tr>
 <tr><td>Fernanda Degolin como instrutora das Imersões Front-End</td><td><span class="kind loc">local</span><a href="../Imers%C3%B5es/Kickoff%20Imers%C3%A3o%20Front-End%202%C2%AA%20Ed%202b7379bdd09b81af8eded074f6469177.md">Kickoff Imersão Front-End 2ª Ed</a> · <a href="../Imers%C3%B5es/Imers%C3%A3o%20Front-End%20na%20era%20da%20IA%20302379bdd09b808fb88dfca070cbb8d4.md">Imersão Front-End na era da IA</a></td></tr>
 <tr><td>Luri: frase, funções, Luri Vision e Luri em cada plano</td><td><span class="kind">site</span><a href="https://www.alura.com.br/luri-inteligencia-artificial" target="_blank" rel="noopener">alura.com.br/luri-inteligencia-artificial</a> · <a href="https://www.alura.com.br/planos-cursos-online" target="_blank" rel="noopener">/planos-cursos-online</a></td></tr>
-<tr><td>Mascote da Luri (capacete de escafandro) e animação em loop</td><td><span class="kind loc">local</span><a href="../../11.%20Projetos%20Novembro%202026/Luri%20Mascot/README.md">Luri Mascot (README)</a><small>Imagem e vídeo copiados para assets/img em 23/12/2026.</small></td></tr>
+<tr><td>Mascote da Luri (capacete de escafandro): animação em loop e as 12 expressões. Concept art, não é a arte final</td><td><span class="kind loc">local</span><a href="../../2026/11.%20Projetos%20Novembro%202026/Luri%20Mascot/README.md">Luri Mascot (README)</a><small>Imagem e vídeo copiados para assets/img em 23/12/2026; expressões, em 28/12/2026.</small></td></tr>
 <tr><td>"Vencer tem caminho. A Luri ajusta pra você."</td><td><span class="kind loc">local</span><a href="../Reuni%C3%B5es/12.2026%20Campanha%20Primeiro%20Trimestre%202027/%7BTexto%20%C3%82ncora%7D%20Campanha%201T%202027%201.md">{Texto Âncora} Campanha 1T 2027.md</a></td></tr>
       </tbody>
     </table>
+    </div>
+    </details>
   </div>
 </section>
 
@@ -687,5 +710,45 @@
 <footer class="page-foot">
   <div class="wrap"><a href="01-historia-da-marca.html">&larr; Anterior: História da marca</a><a href="03-produto-e-portfolio.html">Próximo: Produto e portfólio &rarr;</a></div>
 </footer>
+<script>
+/* Slider da Luri: 1 slide por segundo, em loop. Pausa com mouse, foco, toque ou fora da tela. */
+(function(){
+  var g=document.querySelector('.lu-gal'); if(!g) return;
+  var box=g.parentNode, calm=matchMedia('(prefers-reduced-motion: reduce)');
+  var figs=[].slice.call(g.children), total=figs.length;
+  figs.forEach(function(f){var c=f.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelector('img').alt='';g.appendChild(c);});
+  function step(){return figs[1].offsetLeft-figs[0].offsetLeft;}
+  var cur=0, raf=0;
+  function sync(){if(!raf)cur=Math.round(g.scrollLeft/step());}
+  function move(n){
+    var s=step(); sync();
+    if(n>0&&cur>=total){cur-=total;g.scrollLeft-=total*s;}
+    if(n<0&&cur+n<0){cur+=total;g.scrollLeft+=total*s;}
+    cur+=n;
+    cancelAnimationFrame(raf); g.style.scrollSnapType='none';
+    var from=g.scrollLeft, to=cur*s, t0=performance.now(), dur=calm.matches?0:450;
+    (function f(){
+      var k=dur?Math.min(1,(performance.now()-t0)/dur):1;
+      g.scrollLeft=from+(to-from)*(1-Math.pow(1-k,3));
+      if(k<1) raf=requestAnimationFrame(f); else {raf=0;g.style.scrollSnapType='';}
+    })();
+  }
+  function stop(){if(raf){cancelAnimationFrame(raf);raf=0;g.style.scrollSnapType='';}}
+  function page(){return Math.max(1,Math.floor(g.clientWidth/step())-1);}
+  var over=false, focus=false, seen=false, hold=0;
+  box.querySelector('.prev').onclick=function(){hold=Date.now()+3000;move(-page());};
+  box.querySelector('.next').onclick=function(){hold=Date.now()+3000;move(page());};
+  box.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')over=true;});
+  box.addEventListener('pointerleave',function(){over=false;});
+  box.addEventListener('focusin',function(e){focus=e.target.matches(':focus-visible');});
+  box.addEventListener('focusout',function(){focus=false;});
+  ['touchstart','touchmove','touchend'].forEach(function(t){g.addEventListener(t,function(){stop();hold=Date.now()+3000;},{passive:true});});
+  new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting;},{threshold:.4}).observe(g);
+  setInterval(function(){
+    if(seen&&!over&&!focus&&!document.hidden&&!calm.matches&&Date.now()>hold) move(1);
+  },1000);
+})();
+</script>
+<script src="assets/fontes.js"></script>
 </body>
 </html>

@@ -1856,3 +1856,39 @@ h1.h-long{font-size:clamp(34px,3.6vw,54px);max-width:none}
 .yp-go:hover{background:var(--dev-blue)}
 .yp.k-pm .yp-go{background:#6A45C9}
 @media (max-width:640px){.yp-r{grid-template-columns:1fr;gap:2px}}
+
+/* ===== 02 · galeria da Luri ===== */
+.lu-note{display:flex;align-items:center;gap:14px;margin:0 0 18px;padding:14px 18px;border-radius:14px;border:1px dashed rgba(103,254,133,.5);background:rgba(103,254,133,.07);font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.88)}
+.lu-note b{flex:none;font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:7px;background:var(--green-dev);color:#0E3A1A}
+.lu-sl{position:relative}
+.lu-gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 0;scrollbar-width:none;outline:none;border-radius:16px}
+.lu-gal::-webkit-scrollbar{display:none}
+.lu-gal:focus-visible{box-shadow:0 0 0 2px var(--blue-300)}
+.lu-gal figure{flex:0 0 calc((100% - 70px)/5.5);scroll-snap-align:start}
+.lu-ar{position:absolute;z-index:3;top:calc(50% - 46px);width:46px;height:46px;display:grid;place-items:center;border:0;border-radius:50%;background:#fff;color:var(--tech-blue);cursor:pointer;box-shadow:0 12px 28px -8px rgba(0,0,0,.6);transition:background .2s,color .2s,opacity .2s}
+.lu-ar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.lu-ar:hover{background:var(--green-dev);color:#0E3A1A}
+.lu-ar:disabled{opacity:0;pointer-events:none}
+.lu-ar.prev{left:-20px}.lu-ar.next{right:-20px}
+@media (max-width:1100px){.lu-gal figure{flex-basis:calc((100% - 42px)/3.5)}}
+@media (max-width:640px){.lu-gal figure{flex-basis:62%}.lu-ar.prev{left:-8px}.lu-ar.next{right:-8px}}
+.lu-gal figure{margin:0;border-radius:16px;overflow:hidden;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:transform .3s,border-color .3s}
+.lu-gal figure:hover{transform:translateY(-5px);border-color:var(--blue-300)}
+.lu-gal img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.lu-gal figcaption{padding:12px 14px 15px}
+.lu-gal b{display:block;font-family:var(--display);font-weight:500;font-size:15.5px}
+.lu-gal figcaption span{display:block;margin-top:3px;font-size:12.5px;line-height:1.4;color:rgba(255,255,255,.7)}
+@media (max-width:640px){.lu-note{flex-direction:column;align-items:flex-start;gap:8px}}
+
+/* ===== Fontes da verdade: link de expandir ===== */
+.truth{padding:26px 0}
+.ft summary{list-style:none;display:inline-flex;align-items:center;gap:10px;padding:8px 0;cursor:pointer;color:var(--tech-blue)}
+.ft summary::-webkit-details-marker{display:none}
+.ft summary span{font-family:var(--display);font-weight:600;font-size:15px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.ft summary small{font-size:13.5px;color:var(--muted)}
+.ft summary svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.ft summary:hover span{text-decoration-thickness:2px}
+.ft summary:focus-visible{outline:2px solid var(--tech-blue);outline-offset:4px;border-radius:6px}
+.ft[open] summary svg{transform:rotate(180deg)}
+.ft-body{padding:22px 0 30px}
+@media (max-width:640px){.ft summary small{display:none}}

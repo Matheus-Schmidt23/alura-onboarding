@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Encode+Sans:wght@300;400;500;600&family=Roboto+Flex:opsz,wght@8..144,300;8..144,400;8..144,500;8..144,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/pagina.css?v=57">
+<link rel="stylesheet" href="assets/pagina.css?v=62">
 </head>
 <body>
 
@@ -171,8 +171,9 @@
 <!-- FONTES DA VERDADE -->
 <section id="fontes" class="truth" aria-labelledby="t-fontes">
   <div class="wrap">
-    <p class="eyebrow">Fontes da verdade</p>
-    <h2 id="t-fontes">De onde vem cada informação</h2>
+    <details class="ft">
+      <summary><span id="t-fontes">Fontes da verdade</span><small>De onde vem cada informação</small><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3"/></svg></summary>
+    <div class="ft-body">
     <p class="sec-lead"><span class="kind loc">local</span> arquivo nas pastas do projeto · <span class="kind int">leitura nossa</span> interpretação, sem fonte oficial.</p>
     <table>
       <thead><tr><th>Informação</th><th>Fonte</th></tr></thead>
@@ -189,6 +190,8 @@
 <tr><td>Imagem do hero</td><td><span class="kind int">gerada</span>Foto de objetos gerada no Magnific com a luz azul do keyvisual.</td></tr>
       </tbody>
     </table>
+    </div>
+    </details>
   </div>
 </section>
 
@@ -235,5 +238,6 @@
   tp.append(root,tree);
 })();
 </script>
+<script src="assets/fontes.js"></script>
 </body>
 </html>
