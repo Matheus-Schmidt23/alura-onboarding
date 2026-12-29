@@ -1925,3 +1925,88 @@ h1.h-long{font-size:clamp(34px,3.6vw,54px);max-width:none}
 
 @media (min-width:901px){.stats.s3 .wrap{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.stats.s3 .stat:last-child{grid-column:1/-1}}
+
+/* Topologia: só a PM3 tem tag */
+.tp-more .mb.pm3{background:#6A45C9;border-color:#6A45C9;color:#fff;font-weight:500}
+.tp-key i.pm3{background:#6A45C9;border-color:#6A45C9}
+
+/* Organograma da PM3: sem fundo e com Inside Sales (4 colunas) */
+.pt,.pt:hover,.pt:focus{padding:0;border:0;border-radius:0;background:none;box-shadow:none;transform:none}
+.pt-s{display:flex;align-items:center;gap:12px;min-height:76px;padding:12px 14px}
+.pt-in2{display:grid;place-items:center;background:linear-gradient(135deg,#7A9FF0,#0429BC);color:#fff;font-family:var(--display);font-weight:600;font-size:17px}
+@media (min-width:901px){
+.pt-tree{grid-template-columns:calc((100% - 60px) / 4) minmax(0,1fr)}
+.pt-tree::before{left:calc((100% - 60px) / 8);right:calc((100% - 60px) * 3 / 8 + 20px)}
+}
+@media (min-width:621px){
+.pt-aq .pt-cols{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pt-aq .pt-cols::before{left:calc((100% - 40px) / 6);right:calc((100% - 40px) / 6)}
+}
+
+/* Topologia: box da Comunicação PM3 em roxo */
+.tp-n.pm3{background:linear-gradient(135deg,#7B5BD6,#5B3FC4);border-color:#5B3FC4;box-shadow:0 14px 26px -16px rgba(91,63,196,.9)}
+.tp-n.pm3 .tp-tx b,.tp-n.pm3 .tp-tx small{color:#fff}
+.tp-n.pm3 .tp-av{background:#fff;color:#5B3FC4;box-shadow:0 0 0 2px #6A45C9,0 0 0 3.5px rgba(255,255,255,.6)}
+.tp-n.pm3 em,.tp-n.pm3:hover em,.tp-n.pm3[open] em{background:rgba(255,255,255,.2);color:#fff}
+.tp-n.pm3:hover,.tp-n.pm3[open]{border-color:#4A31A8}
+.tp-n.pm3 .tp-more{border-color:rgba(255,255,255,.25)}
+.tp-n.pm3 .tp-more .mb.pm3{background:#fff;border-color:#fff;color:#4A31A8}
+
+/* Organograma da PM3 sem o box do topo: saem as linhas que ligavam a ele */
+.pt-tree{margin-top:0}
+.pt-tree::before,.pt-br::before{display:none}
+
+/* Organograma da PM3: lideranças que são da Alura, em azul */
+.pt-n.lead.lid-alura{background:var(--tech-blue);border-color:var(--tech-blue)}
+.pt-n.lead.lid-alura .pt-ph{box-shadow:0 0 0 2px var(--tech-blue),0 0 0 4.5px rgba(255,255,255,.65)}
+.pt-n.lead.lid-alura .pt-tag{background:#fff;color:var(--tech-blue)}
+.pt-n.lead.lid-alura .pt-in2{background:#fff;color:var(--tech-blue)}
+.pt-leg i.lid-alura{background:var(--tech-blue);box-shadow:none}
+.pt-n.lead.lid-alura .pt-tag{white-space:nowrap;letter-spacing:.04em;padding:3px 8px}
+/* Liderança da PM3, em roxo */
+.pt-n.lead.lid-pm3{background:linear-gradient(135deg,#7B5BD6,#5B3FC4);border-color:#5B3FC4}
+.pt-n.lead.lid-pm3 .pt-ph{box-shadow:0 0 0 2px #6A45C9,0 0 0 4.5px rgba(255,255,255,.65)}
+.pt-n.lead.lid-pm3 .pt-tag{background:#fff;color:#4A31A8;white-space:nowrap;letter-spacing:.04em;padding:3px 8px}
+.pt-n.lead.lid-pm3 .pt-more p{color:rgba(255,255,255,.9)}
+.pt-n.lead.lid-pm3 .pt-in{color:#4A31A8}
+.pt-leg i.lid-pm3{background:#6A45C9;box-shadow:none}
+.pt-n.pt-hd .pt-tag{margin-top:2px;background:#fff;color:var(--tech-blue);white-space:nowrap;letter-spacing:.04em;padding:3px 8px}
+@media (min-width:901px){.pt-hd-t,.pt-n.pt-hd>summary{min-height:96px}}
+/* Liderança Alura e PM3: box preto com as duas etiquetas */
+.pt-n.pt-hd.lid-duo{background:var(--new-black);border-color:var(--new-black);box-shadow:0 16px 30px -18px rgba(1,12,83,.9)}
+.pt-n.pt-hd.lid-duo>summary{flex-wrap:wrap;gap:10px 12px;padding:14px}
+.pt-n.pt-hd.lid-duo .pt-ph{box-shadow:0 0 0 2px var(--new-black),0 0 0 4.5px rgba(255,255,255,.6)}
+.pt-tags{flex:0 0 100%;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.pt-n.pt-hd.lid-duo .pt-tag{margin:0;background:var(--tech-blue);color:#fff}
+.pt-n.pt-hd.lid-duo .pt-tag.t-pm3{background:#6A45C9}
+.pt-n.pt-hd.lid-duo .pt-in{color:var(--new-black)}
+.pt-leg i.lid-duo{background:var(--new-black);box-shadow:none}
+@media (min-width:901px){.pt-hd-t,.pt-n.pt-hd>summary{min-height:112px}}
+
+/* Frentes em transição: fotos de quem cuidava e de quem assume */
+.trocas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.troca{--c:var(--tech-blue);--ct:#fff;--cl:var(--tint);display:flex;flex-direction:column;overflow:hidden;border-radius:20px;background:#fff;box-shadow:0 22px 40px -26px rgba(1,12,83,.6);transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s ease}
+.troca.am{--c:#FFD23F;--ct:var(--new-black);--cl:#FFF6D6}
+.troca.rx{--c:#5B3FC4;--cl:#EFEAFB}
+.troca:hover{transform:translateY(-5px);box-shadow:0 30px 46px -24px rgba(1,12,83,.7)}
+.tc-h{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:84px;padding:12px;background:var(--c);text-align:center}
+.tc-h h3{margin:0;font-family:var(--display);font-weight:600;font-size:18.5px;line-height:1.15;color:var(--ct)}
+.tc-t{padding:4px 9px;border-radius:99px;background:var(--green-dev);color:var(--new-black);font-family:var(--display);font-weight:700;font-size:9.5px;line-height:1.2;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.tc-a,.tc-d{position:relative;padding:20px 10px 34px;text-align:center}
+.tc-d{flex:1;padding:30px 10px 20px;background:var(--cl)}
+.tc-a small,.tc-d small{display:block;margin-bottom:12px;font-family:var(--display);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.tc-d small{color:var(--ink)}
+.tc-g{display:flex;justify-content:center;gap:10px}
+.tc-p{display:grid;justify-items:center;gap:8px;flex:0 1 82px;min-width:0}
+.tc-p b{font-family:var(--display);font-weight:600;font-size:14.5px;line-height:1.2;color:var(--ink)}
+.tc-f{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 22%;background:linear-gradient(135deg,#7A9FF0,#0429BC);color:#fff;font-family:var(--display);font-weight:600;font-size:22px;box-shadow:0 0 0 3px #fff,0 0 0 5.5px var(--c);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.tc-f.q{background:#fff;color:var(--c);font-size:28px;box-shadow:none;border:2.5px dashed var(--c)}
+.troca:hover .tc-d .tc-f{transform:scale(1.07)}
+.tc-a .tc-f{filter:grayscale(1);opacity:.6;box-shadow:0 0 0 3px #fff,0 0 0 5.5px #C3C8D6}
+.tc-a .tc-p b{font-weight:500;color:var(--muted)}
+.tc-d::before{content:"";position:absolute;left:50%;top:-18px;width:36px;height:36px;margin-left:-18px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px #fff}
+.tc-d::after{content:"";position:absolute;left:50%;top:-7px;width:10px;height:10px;margin-left:-5px;border-right:2.5px solid var(--ct);border-bottom:2.5px solid var(--ct);rotate:45deg}
+@media (max-width:1100px){.trocas{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:760px){.trocas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.trocas{grid-template-columns:1fr}.tc-h{min-height:64px}}
+.pt-more{padding:0 16px 16px;text-align:center}.pt-n:not(.pt-hd) .pt-more{padding-left:78px;text-align:left}
