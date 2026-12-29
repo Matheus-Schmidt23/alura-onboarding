@@ -1915,3 +1915,13 @@ h1.h-long{font-size:clamp(34px,3.6vw,54px);max-width:none}
 .ars+.gloss{margin:30px 0 26px}
 
 .truth .ft-h{font-family:var(--display);font-weight:500;font-size:18px;margin:36px 0 14px}
+
+/* Imersões: cards das edições dentro da margem */
+@media (min-width:1101px){.im-cal{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.im-cal article{padding:20px 14px}.im-cal dt{letter-spacing:.04em;font-size:10px}}
+
+/* Topologia: cargo e área em duas linhas iguais */
+.tp-hd .tp-tx small{letter-spacing:.03em;white-space:nowrap}
+.tp-hd{padding-left:10px;padding-right:10px}
+
+@media (min-width:901px){.stats.s3 .wrap{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.stats.s3 .stat:last-child{grid-column:1/-1}}
