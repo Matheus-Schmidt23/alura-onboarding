@@ -1973,13 +1973,13 @@ h1.h-long{font-size:clamp(34px,3.6vw,54px);max-width:none}
 .pt-n.pt-hd .pt-tag{margin-top:2px;background:#fff;color:var(--tech-blue);white-space:nowrap;letter-spacing:.04em;padding:3px 8px}
 @media (min-width:901px){.pt-hd-t,.pt-n.pt-hd>summary{min-height:96px}}
 /* Liderança Alura e PM3: box preto com as duas etiquetas */
-.pt-n.pt-hd.lid-duo{background:var(--new-black);border-color:var(--new-black);box-shadow:0 16px 30px -18px rgba(1,12,83,.9)}
-.pt-n.pt-hd.lid-duo>summary{flex-wrap:wrap;gap:10px 12px;padding:14px}
-.pt-n.pt-hd.lid-duo .pt-ph{box-shadow:0 0 0 2px var(--new-black),0 0 0 4.5px rgba(255,255,255,.6)}
+.pt-n:is(.pt-hd,.lead).lid-duo{background:var(--new-black);border-color:var(--new-black);box-shadow:0 16px 30px -18px rgba(1,12,83,.9)}
+.pt-n:is(.pt-hd,.lead).lid-duo>summary{flex-wrap:wrap;gap:10px 12px;padding:14px}
+.pt-n:is(.pt-hd,.lead).lid-duo .pt-ph{box-shadow:0 0 0 2px var(--new-black),0 0 0 4.5px rgba(255,255,255,.6)}
 .pt-tags{flex:0 0 100%;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
-.pt-n.pt-hd.lid-duo .pt-tag{margin:0;background:var(--tech-blue);color:#fff}
-.pt-n.pt-hd.lid-duo .pt-tag.t-pm3{background:#6A45C9}
-.pt-n.pt-hd.lid-duo .pt-in{color:var(--new-black)}
+.pt-n:is(.pt-hd,.lead).lid-duo .pt-tag{margin:0;white-space:nowrap;letter-spacing:.04em;padding:3px 8px;background:var(--tech-blue);color:#fff}
+.pt-n:is(.pt-hd,.lead).lid-duo .pt-tag.t-pm3{background:#6A45C9}
+.pt-n:is(.pt-hd,.lead).lid-duo .pt-in{color:var(--new-black)}
 .pt-leg i.lid-duo{background:var(--new-black);box-shadow:none}
 @media (min-width:901px){.pt-hd-t,.pt-n.pt-hd>summary{min-height:112px}}
 
@@ -2011,8 +2011,8 @@ h1.h-long{font-size:clamp(34px,3.6vw,54px);max-width:none}
 @media (max-width:480px){.trocas{grid-template-columns:1fr}.tc-h{min-height:64px}}
 .pt-more{padding:0 16px 16px;text-align:center}.pt-n:not(.pt-hd) .pt-more{padding-left:78px;text-align:left}
 /* Organograma da PM3: cards fixos, sem abrir */
-.pt-n.pt-hd>.pt-s{justify-content:center}
-.pt-n.pt-hd.lid-duo>.pt-s{flex-wrap:wrap;gap:10px 12px;padding:14px}
+.pt-n.pt-hd>.pt-s,.pt-n.lead.lid-duo>.pt-s{justify-content:center}
+.pt-n:is(.pt-hd,.lead).lid-duo>.pt-s{flex-wrap:wrap;gap:10px 12px;padding:14px}
 @media (min-width:901px){.pt-n.pt-hd>.pt-s{min-height:112px}}
 
 /* Página 06: box do PDF de kickoff ao lado do título da campanha */
